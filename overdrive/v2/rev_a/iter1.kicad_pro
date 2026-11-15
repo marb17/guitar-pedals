@@ -665,7 +665,7 @@
         "uuid": "7c1d17dd-5aa2-4612-ad2b-c1bf8914d6a2"
       }
     ],
-    "used_designators": "#PWR1-28,C1-17,D1-39,DZ1-4,GAIN1,GAIN_TOGGLE_1,HIGH\\-CUT1,LED1-4,LOW\\-CUT1,Q1-3,R1-25,RV1-3,SW1-8,U1-4,VOLUME1",
+    "used_designators": "#PWR1-32,C1-17,D1-39,DZ1-4,GAIN1,GAIN_TOGGLE_1,HIGH\\-CUT1,LED1-4,LOW\\-CUT1,Q1-3,R1-30,RV1-3,SW1-8,U1-6,VOLUME1",
     "variants": []
   },
   "sheets": [
