@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,16 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.35,
+        0.5,
+        0.75,
+        1.0,
+        2.0,
+        3.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +248,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -527,7 +547,7 @@
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "./",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
@@ -653,6 +673,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -665,7 +693,7 @@
         "uuid": "7c1d17dd-5aa2-4612-ad2b-c1bf8914d6a2"
       }
     ],
-    "used_designators": "#PWR1-32,C1-17,D1-39,DRY/WET1,DZ1-4,GAIN1,GAIN_TOGGLE_1,HIGH\\-CUT1,K1,LED1-4,LOW\\-CUT1,Q1-3,R1-30,RV1-3,SW1-8,U1-6,VOLUME1",
+    "used_designators": "#PWR1-43,C1-20,D1-39,DRY/WET1,DZ1-4,GAIN1,GAIN_TOGGLE_1,HIGH\\-CUT1,J1-5,K1,LED1-4,LOW\\-CUT1,Q1-3,R1-30,RV1-3,SW1-9,SW1A1,SW1B1,U1-7,VOLUME1",
     "variants": []
   },
   "sheets": [
