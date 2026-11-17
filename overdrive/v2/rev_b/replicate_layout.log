@@ -1,0 +1,111 @@
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'win32'
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.11.5 (main, Oct 29 2026, 05:20:44) [MSC v.1951 64 bit (AMD64)]'
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.8
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x000001E6705843A0>
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 501:Preparing replicator with SW5 as a reference
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 118:getting a list of all footprints on board
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 549:source anchor footprint is 'SW5'
+Located on: ['/Diode Array1/']
+With filenames: ['diode_array.kicad_sch']
+With sheet_id:['/Diode Array1/']
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 556:Corresponding footprints are 
+[('SW6', ['/Diode Array2/']), ('SW7', ['/Diode Array3/']), ('SW4', ['/Diode Array/']), ('SW5', ['/Diode Array1/'])]
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 568:Showing dialog
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Diode Array1/', file:'diode_array.kicad_sch'
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Diode Array/'], ['/Diode Array2/'], ['/Diode Array3/']]
+11-17 22:24:06 root 156:possible dst fp: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:06 root 160:src nets: ['Net-(D15-K)', '/Diode Array/ANODE', 'Net-(D15-A)', 'Net-(LED2-A)', 'Net-(D13-K)', 'Net-(D14-K)', 'Net-(DZ2-A)', 'Net-(D14-A)', 'Net-(D16-A)', 'Net-(D20-A)', 'Net-(D18-A)', 'Net-(D13-A)', '/Diode Array/CATHODE']
+11-17 22:24:06 root 161:norm nets: ['ANODE', 'CATHODE', 'Net-(D13-A)', 'Net-(D13-K)', 'Net-(D14-A)', 'Net-(D14-K)', 'Net-(D15-A)', 'Net-(D15-K)', 'Net-(D16-A)', 'Net-(D18-A)', 'Net-(D20-A)', 'Net-(DZ2-A)', 'Net-(LED2-A)']
+11-17 22:24:06 root 169:dst fp: SW6, sheet path: /Diode Array/, fp path: /Diode Array2/
+11-17 22:24:06 root 169:dst fp: SW7, sheet path: /Diode Array/, fp path: /Diode Array3/
+11-17 22:24:06 root 169:dst fp: SW4, sheet path: /Diode Array/, fp path: /Diode Array/
+11-17 22:24:06 root 169:dst fp: SW5, sheet path: /Diode Array/, fp path: /Diode Array1/
+11-17 22:24:06 root 169:dst fp: SW6, sheet path: /Diode Array2/, fp path: /Diode Array2/
+11-17 22:24:06 root 169:dst fp: SW7, sheet path: /Diode Array2/, fp path: /Diode Array3/
+11-17 22:24:06 root 169:dst fp: SW4, sheet path: /Diode Array2/, fp path: /Diode Array/
+11-17 22:24:06 root 169:dst fp: SW5, sheet path: /Diode Array2/, fp path: /Diode Array1/
+11-17 22:24:06 root 169:dst fp: SW6, sheet path: /Diode Array3/, fp path: /Diode Array2/
+11-17 22:24:06 root 169:dst fp: SW7, sheet path: /Diode Array3/, fp path: /Diode Array3/
+11-17 22:24:06 root 169:dst fp: SW4, sheet path: /Diode Array3/, fp path: /Diode Array/
+11-17 22:24:06 root 169:dst fp: SW5, sheet path: /Diode Array3/, fp path: /Diode Array1/
+11-17 22:24:06 root 193:list of found dst fps: ['SW4', 'SW6', 'SW7']
+11-17 22:24:06 root 196:list of sheets for listbox: ['/Diode Array/ (SW4)', '/Diode Array2/ (SW6)', '/Diode Array3/ (SW7)']
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/Diode Array1/']
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 435:Using frame-relative dialog position
+11-17 22:24:06 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 580:Dialog position: wx.Point(2997, 143)
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Diode Array1/', file:'diode_array.kicad_sch'
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Diode Array/'], ['/Diode Array2/'], ['/Diode Array3/']]
+11-17 22:24:08 root 156:possible dst fp: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:08 root 160:src nets: ['Net-(D15-K)', '/Diode Array/ANODE', 'Net-(D15-A)', 'Net-(LED2-A)', 'Net-(D13-K)', 'Net-(D14-K)', 'Net-(DZ2-A)', 'Net-(D14-A)', 'Net-(D16-A)', 'Net-(D20-A)', 'Net-(D18-A)', 'Net-(D13-A)', '/Diode Array/CATHODE']
+11-17 22:24:08 root 161:norm nets: ['ANODE', 'CATHODE', 'Net-(D13-A)', 'Net-(D13-K)', 'Net-(D14-A)', 'Net-(D14-K)', 'Net-(D15-A)', 'Net-(D15-K)', 'Net-(D16-A)', 'Net-(D18-A)', 'Net-(D20-A)', 'Net-(DZ2-A)', 'Net-(LED2-A)']
+11-17 22:24:08 root 169:dst fp: SW6, sheet path: /Diode Array/, fp path: /Diode Array2/
+11-17 22:24:08 root 169:dst fp: SW7, sheet path: /Diode Array/, fp path: /Diode Array3/
+11-17 22:24:08 root 169:dst fp: SW4, sheet path: /Diode Array/, fp path: /Diode Array/
+11-17 22:24:08 root 169:dst fp: SW5, sheet path: /Diode Array/, fp path: /Diode Array1/
+11-17 22:24:08 root 169:dst fp: SW6, sheet path: /Diode Array2/, fp path: /Diode Array2/
+11-17 22:24:08 root 169:dst fp: SW7, sheet path: /Diode Array2/, fp path: /Diode Array3/
+11-17 22:24:08 root 169:dst fp: SW4, sheet path: /Diode Array2/, fp path: /Diode Array/
+11-17 22:24:08 root 169:dst fp: SW5, sheet path: /Diode Array2/, fp path: /Diode Array1/
+11-17 22:24:08 root 169:dst fp: SW6, sheet path: /Diode Array3/, fp path: /Diode Array2/
+11-17 22:24:08 root 169:dst fp: SW7, sheet path: /Diode Array3/, fp path: /Diode Array3/
+11-17 22:24:08 root 169:dst fp: SW4, sheet path: /Diode Array3/, fp path: /Diode Array/
+11-17 22:24:08 root 169:dst fp: SW5, sheet path: /Diode Array3/, fp path: /Diode Array1/
+11-17 22:24:08 root 193:list of found dst fps: ['SW4', 'SW6', 'SW7']
+11-17 22:24:08 root 196:list of sheets for listbox: ['/Diode Array/ (SW4)', '/Diode Array2/ (SW6)', '/Diode Array3/ (SW7)']
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/Diode Array1/']
+11-17 22:24:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Diode Array1/', file:'diode_array.kicad_sch'
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Diode Array/'], ['/Diode Array2/'], ['/Diode Array3/']]
+11-17 22:24:11 root 156:possible dst fp: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:11 root 160:src nets: ['Net-(D15-K)', '/Diode Array/ANODE', 'Net-(D15-A)', 'Net-(LED2-A)', 'Net-(D13-K)', 'Net-(D14-K)', 'Net-(DZ2-A)', 'Net-(D14-A)', 'Net-(D16-A)', 'Net-(D20-A)', 'Net-(D18-A)', 'Net-(D13-A)', '/Diode Array/CATHODE']
+11-17 22:24:11 root 161:norm nets: ['ANODE', 'CATHODE', 'Net-(D13-A)', 'Net-(D13-K)', 'Net-(D14-A)', 'Net-(D14-K)', 'Net-(D15-A)', 'Net-(D15-K)', 'Net-(D16-A)', 'Net-(D18-A)', 'Net-(D20-A)', 'Net-(DZ2-A)', 'Net-(LED2-A)']
+11-17 22:24:11 root 169:dst fp: SW6, sheet path: /Diode Array/, fp path: /Diode Array2/
+11-17 22:24:11 root 169:dst fp: SW7, sheet path: /Diode Array/, fp path: /Diode Array3/
+11-17 22:24:11 root 169:dst fp: SW4, sheet path: /Diode Array/, fp path: /Diode Array/
+11-17 22:24:11 root 169:dst fp: SW5, sheet path: /Diode Array/, fp path: /Diode Array1/
+11-17 22:24:11 root 169:dst fp: SW6, sheet path: /Diode Array2/, fp path: /Diode Array2/
+11-17 22:24:11 root 169:dst fp: SW7, sheet path: /Diode Array2/, fp path: /Diode Array3/
+11-17 22:24:11 root 169:dst fp: SW4, sheet path: /Diode Array2/, fp path: /Diode Array/
+11-17 22:24:11 root 169:dst fp: SW5, sheet path: /Diode Array2/, fp path: /Diode Array1/
+11-17 22:24:11 root 169:dst fp: SW6, sheet path: /Diode Array3/, fp path: /Diode Array2/
+11-17 22:24:11 root 169:dst fp: SW7, sheet path: /Diode Array3/, fp path: /Diode Array3/
+11-17 22:24:11 root 169:dst fp: SW4, sheet path: /Diode Array3/, fp path: /Diode Array/
+11-17 22:24:11 root 169:dst fp: SW5, sheet path: /Diode Array3/, fp path: /Diode Array1/
+11-17 22:24:11 root 193:list of found dst fps: ['SW4', 'SW6', 'SW7']
+11-17 22:24:11 root 196:list of sheets for listbox: ['/Diode Array/ (SW4)', '/Diode Array2/ (SW6)', '/Diode Array3/ (SW7)']
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/Diode Array1/']
+11-17 22:24:11 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Diode Array1/', file:'diode_array.kicad_sch'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['SW6', 'SW7', 'SW4', 'SW5']
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Diode Array/'], ['/Diode Array2/'], ['/Diode Array3/']]
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 280:Replicating layout
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 289:Starting replication of sheets: [['/Diode Array/'], ['/Diode Array2/'], ['/Diode Array3/']]
+on level: ['/Diode Array1/']
+with tracks=True, zone=False, text=False, text=True, intersecting=False, remove=False, locked footprints=False, group_only=False
+11-17 22:24:15 root 372:updating GUI message: 'Preparing for replication'
+11-17 22:24:15 root 377:updating GUI with: 0
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 359:Getting the list of source footprints
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 369:Getting the list of all the remaining footprints
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 376:Getting source tracks
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 380:Getting source zones
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 384:Getting source text items
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 388:Getting source drawing items
+11-17 22:24:15 root 372:updating GUI message: 'Replicating footprints'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 900:Replicating footprints
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['/Diode Array/']
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '81110655-2583-4882-97A4-DDC2209913C3'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '81110655-2583-4882-97A4-DDC2209913C3'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D21'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '0F9BB246-3D9E-4F48-A9CF-851B145ABBA1'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '0F9BB246-3D9E-4F48-A9CF-851B145ABBA1'
+11-17 22:24:15 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D12'
