@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MTS-203") (type "KiCad") (uri "${KIPRJMOD}/MTS-203.pretty") (options "") (descr ""))
+)
