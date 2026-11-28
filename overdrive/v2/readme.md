@@ -6,8 +6,8 @@ some parts are part of the **JHS Morning Glory** pedal
 
 ---
 
-![front pcb](overdrive/v2/rev_e/images/rev_e_front_A.png)
-![back pcb](overdrive/v2/rev_e/images/rev_e_back_A.png)
+![front pcb](rev_e/images/rev_e_front_A.png)
+![back pcb](rev_e/images/rev_e_back_A.png)
 
 ---
 
