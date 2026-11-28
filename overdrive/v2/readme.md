@@ -6,6 +6,11 @@ some parts are part of the **JHS Morning Glory** pedal
 
 ---
 
+![front pcb](overdrive/v2/rev_e/images/rev_e_front_A.png)
+![back pcb](overdrive/v2/rev_e/images/rev_e_back_A.png)
+
+---
+
 # power supply
 - uses a `LM317` variable linear voltage regulator to regulate the voltage
 - uses a `P-Channel MOSFET` reverse voltage protection circuit
