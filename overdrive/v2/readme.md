@@ -16,6 +16,7 @@ some parts are part of the **JHS Morning Glory** pedal
 - uses a `P-Channel MOSFET` reverse voltage protection circuit
 - **filtering** for ripples
 - adjustable final **VCC** voltage (recco. value 7.0v - 7.3v, max around 7.7v - 7.8v)
+- regulator can be **bypassed**
 
 
 # input buffer
