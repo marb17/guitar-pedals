@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> this is up-to-date for rev_e
+
 this overdrive circuit is meant to be a "swiss-army" type of pedal
 some parts are part of the **JHS Morning Glory** pedal
 
