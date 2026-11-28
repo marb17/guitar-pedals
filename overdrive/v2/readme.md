@@ -7,12 +7,14 @@ some parts are part of the **JHS Morning Glory** pedal
 - uses a `LM317` variable linear voltage regulator to regulate the voltage
 - uses a `P-Channel MOSFET` reverse voltage protection circuit
 - **filtering** for ripples
-- adjustable final **VCC** voltage (`0-6v` as per `LM317` specification, can be pushed to around `8.7v` but can be unstable)
+- adjustable final **VCC** voltage (`0-6v` as per `LM317` specification, can be pushed to around `7.7v` but can be unstable)
 
 
 # input buffer
-- has a ${1M\Omega}$ input **impedance** 
+- has a 1MΩ input **impedance** 
 - uses a `J201 N-Channel JFET` as a buffer (around **-1dB** gain)
+
+---
 
 # signal stages
 ## gain stage 1 (toggleable)
@@ -29,6 +31,7 @@ some parts are part of the **JHS Morning Glory** pedal
 |       | 100kΩ   | 200kΩ   | 500kΩ  | 1MΩ    |
 | ----- | ------- | ------- | ------ | ------ |
 | 47pF  | 33.8kHz | 16.9kHz | 6.8kHz | 3.4kHz |
+| 100pF[^2] | 15.9kHz | 7.6kHz  | 3.2kHz | 1.6kHz |
 | 147pF | 10.8kHz | 5.4kHz  | 2.2kHz | 1kHz   |
 - toggleable **high-shelf** boost frequencies at **4.8kHz** (**+7dB** boost)
 - toggleable **gain** range
@@ -110,7 +113,7 @@ some parts are part of the **JHS Morning Glory** pedal
 
 ## stage 4 (tone)
 - high-pass tone (15.9Hz - 1.3kHz)[^1] 
-- low-pass tone (1.5kHz - 23.4kHz)[^1]
+- low-pass tone (1.5kHz - 23.4kHz)[^1][^3]
 
 ## stage 5 (dry-wet blend)
 - the wet and dry signals can be blended
@@ -121,3 +124,5 @@ some parts are part of the **JHS Morning Glory** pedal
 - 0Ω - 10kΩ output impedance 
 
 [^1]: all of the RC filter slopes are **6dB/per oct.**
+[^2]: this can be achieved by omitting C15 (C15 is a fixed capacitor that acts as a variable high-cut, the cutoff decreases as the gain increases)
+[^3]: C10 can be omitted to remove some low-pass filtering (allowing for high-end)
