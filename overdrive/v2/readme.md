@@ -1,21 +1,21 @@
 > [!IMPORTANT]
-> this is up-to-date for rev_e
+> this is up-to-date for rev_f
 
 this overdrive circuit is meant to be a "swiss-army" type of pedal
 some parts are part of the **JHS Morning Glory** pedal
 
 ---
 
-![front pcb](rev_e/images/rev_e_front_A.png)
-![back pcb](rev_e/images/rev_e_back_A.png)
+![front pcb](rev_e/images/rev_f_front.png)
+![back pcb](rev_e/images/rev_f_back.png)
 
 ---
 
 # power supply
-- uses a `LM317` variable linear voltage regulator to regulate the voltage
+- uses a `AMS1117-ADJ` variable linear voltage regulator to regulate the voltage
 - uses a `P-Channel MOSFET` reverse voltage protection circuit
 - **filtering** for ripples
-- adjustable final **VCC** voltage (`0-6v` as per `LM317` specification, can be pushed to around `7.7v` but can be unstable)
+- adjustable final **VCC** voltage (recco. value 7.0v - 7.3v, max around 7.7v - 7.8v)
 
 
 # input buffer
