@@ -1,0 +1,363 @@
+(footprint "Relay_SPDT_Fujitsu-MZ-9HS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Relay Omron G5V-1, see http://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf")
+	(tags "Relay Omron G5V-1")
+	(property "Reference" "REF**"
+		(at 2.5 -2.2 0)
+		(layer "F.SilkS")
+		(uuid "f6690e66-f3e1-4279-88ed-043f9cbbdca7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_SPDT_Fujitsu-MZ-9HS"
+		(at 2.5 12.5 0)
+		(layer "F.Fab")
+		(uuid "eaf69a19-2b25-43ab-9de2-a290a4d49698")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9342e3b0-c140-40de-9ec5-9c81f7c4b050")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "894e8724-3a6b-45c5-8835-fa0cd899331b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.6 -1.5)
+		(end 0.6 -1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b400b49-924c-46e3-be84-6202b9f76a08")
+	)
+	(fp_line
+		(start -1.6 0.6)
+		(end -1.6 -1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a82ad7e4-cc17-4252-973d-b48f98939672")
+	)
+	(fp_line
+		(start -1.4 -1.3)
+		(end 6.4 -1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56dc369b-3039-446e-ba6c-2ee47faac67b")
+	)
+	(fp_line
+		(start -1.4 11.4)
+		(end -1.4 -1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f6686cf1-48e7-499b-9980-e3f9927e3f1c")
+	)
+	(fp_line
+		(start 1.565 -0.2335)
+		(end 2.2 -0.2335)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d27dfe98-df57-466d-b9e2-084ea33268e4")
+	)
+	(fp_line
+		(start 1.565 2.9665)
+		(end 2.2 2.9665)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee8ca6b6-a434-4330-adfc-071b6068c3f1")
+	)
+	(fp_line
+		(start 1.692 0.4015)
+		(end 1.692 2.3065)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12d2f6c7-c436-470d-a377-f216800d3fc6")
+	)
+	(fp_line
+		(start 1.692 0.4015)
+		(end 2.708 0.4015)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dc941556-433c-4ee7-8941-20f60b39efce")
+	)
+	(fp_line
+		(start 1.692 0.7825)
+		(end 2.708 1.4175)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a88fbdf8-1591-4e52-be04-9abb1fd35659")
+	)
+	(fp_line
+		(start 1.692 2.3065)
+		(end 2.708 2.3065)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9eba653-52aa-45fb-aebf-04a171f6af38")
+	)
+	(fp_line
+		(start 2.2 -0.2335)
+		(end 2.2 0.4015)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63310d66-7fb0-48b0-8a11-74914e0088e6")
+	)
+	(fp_line
+		(start 2.2 2.9665)
+		(end 2.2 2.3065)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca7fd541-bbf4-4821-8f6d-59331229311f")
+	)
+	(fp_line
+		(start 2.708 2.3065)
+		(end 2.708 0.4015)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a89026fc-c472-47c2-afcf-7bfb281a4a1d")
+	)
+	(fp_line
+		(start 6.4 -1.3)
+		(end 6.4 11.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f2dd1e8-17c6-4935-b0d1-759b4ebb8c17")
+	)
+	(fp_line
+		(start 6.4 11.4)
+		(end -1.4 11.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2ad25aed-3924-4e3a-a022-3c1b6a96405f")
+	)
+	(fp_line
+		(start -1.45 -1.35)
+		(end -1.45 11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9935d86c-b3d0-45ec-ac48-8351b7231aee")
+	)
+	(fp_line
+		(start -1.45 -1.35)
+		(end 6.45 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fce1261c-fc60-47a5-b22c-ec33879109c7")
+	)
+	(fp_line
+		(start 6.45 11.45)
+		(end -1.45 11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1406cc2e-2d8f-4e7a-b912-255938eb7e94")
+	)
+	(fp_line
+		(start 6.45 11.45)
+		(end 6.45 -1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6710072-842d-4b4f-81f6-a95d3c8db6c1")
+	)
+	(fp_line
+		(start -1.2 -0.1)
+		(end -0.1 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b647f3b7-ed18-45ab-ab1c-416966302639")
+	)
+	(fp_line
+		(start -1.2 11.2)
+		(end -1.2 -0.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "561ef6f4-d1f1-4959-99ce-613f25745d34")
+	)
+	(fp_line
+		(start -0.1 -1.1)
+		(end 6.2 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d9b3007-054f-4bcb-b7ae-b104ce28b2eb")
+	)
+	(fp_line
+		(start 6.2 -1.1)
+		(end 6.2 11.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "626d160e-d437-4573-ad98-106e8e9ed9e3")
+	)
+	(fp_line
+		(start 6.2 11.2)
+		(end -1.2 11.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad245846-41af-4fa8-9e9c-6d703f1dac28")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 6.35 0)
+		(layer "F.Fab")
+		(uuid "290107a0-bbcb-4e11-8d24-31667d7e5036")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 5.08 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a9b5ac79-1ae1-4bd9-b6a4-087808b10047")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 2.54)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "718eb578-3d70-4884-9d18-32c8cd628f66")
+	)
+	(pad "7" thru_hole circle
+		(at 0 10.16)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7d9fd68a-0c3d-4605-a602-342cb256796d")
+	)
+	(pad "11" thru_hole circle
+		(at 0 2.54)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "751bd68f-1e92-45d8-8fae-1be0b81c8e40")
+	)
+	(pad "12" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "2bc8c209-0267-46d6-a40d-c606251dc6c6")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron_G5V-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
